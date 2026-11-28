@@ -32,4 +32,4 @@ A classic arcade-style Breakout game built using HTML, CSS, and JavaScript where
 ![Breakout game](image.png)
 
 ## Author
-@Ayontikapal
+@ananttirupati
